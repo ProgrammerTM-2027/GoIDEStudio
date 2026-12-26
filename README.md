@@ -1,3 +1,4 @@
+<img width="1246" height="773" alt="goidestudio" src="https://github.com/user-attachments/assets/f4df3ae5-ce31-4dfc-91df-23e19a2707c9" />
 # GoIDE Studio
 
 A small, fast Go IDE for Windows. One source file, no third-party dependencies, pure Win32 API.
